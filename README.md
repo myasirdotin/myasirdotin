@@ -23,7 +23,7 @@ I teach computer science to school students and build small, useful software in 
 
 | Project | What it is |
 | --- | --- |
-| 📱 **Learn with Khadeejah** | A gentle, ad-free learning app for Muslim children from Pre-Nursery to Class 5. Works offline. **Now on Google Play.** Built with React Native, Expo and TypeScript. |
+| 📱 **Learn with Khadeejah** | A gentle, ad-free learning app for Muslim children from Pre-Nursery to Class 5. Works offline. [**Now on Google Play**](https://play.google.com/store/apps/details?id=com.thekhadeejah.learn.mobile). Built with React Native, Expo and TypeScript. |
 | 💻 **Junior Coders** | School computer science for Grades 6–10: HTML, CSS, JavaScript and Git. Course materials are open in [junior-coders-git-lab](https://github.com/myasirdotin/junior-coders-git-lab), and practice files in [junior-coders-exercises](https://github.com/myasirdotin/junior-coders-exercises). |
 | 🌿 **The Khadeejah of Kashmir** | My perfume brand and online store: [thekhadeejah.com](https://thekhadeejah.com). |
 | 🌐 **Explore With Yasir** | My personal site with hobby projects and apps: [myasirdotin.github.io](https://myasirdotin.github.io/). |
