@@ -2,9 +2,11 @@
 
 # Yasir Rasool
 
-### Explore With Yasir · *Learn. Build. Grow.*
+### I learn by building things.
 
-Learner · tech hobbyist · educator & app builder from **Srinagar, Kashmir**
+Learner · Tech enthusiast · Founder · **Srinagar, Kashmir**
+
+*Explore. Learn. Build. Grow.*
 
 [![Website](https://img.shields.io/badge/Website-myasirdotin.github.io-0B1F3A?style=for-the-badge&logo=githubpages&logoColor=C9A227)](https://myasirdotin.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mryasirrasool-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=C9A227)](https://www.linkedin.com/in/mryasirrasool/)
@@ -17,7 +19,7 @@ Learner · tech hobbyist · educator & app builder from **Srinagar, Kashmir**
 
 ## 👋 About me
 
-I teach computer science to school students and build small, useful software in my spare time. I like projects that are simple, offline-friendly and made with care.
+I am a student, and I expect to stay one. Technology is my hobby: I learn a subject, build something with it, and note it down. I care about learning that is clear, kind and honest.
 
 ## 🚀 What I'm building
 
